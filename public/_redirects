@@ -1,0 +1,4 @@
+# Redirects for Single Page Application
+# This ensures all routes are handled by the SPA router
+
+/*    /index.html   200

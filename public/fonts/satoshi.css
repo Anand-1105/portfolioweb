@@ -1,0 +1,11 @@
+/* Satoshi Variable Font */
+@font-face {
+  font-family: 'Satoshi';
+  src: url('https://fonts.googleapis.com/css2?family=Satoshi:wght@300;400;500;600;700;800;900&display=swap');
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Alternative CDN approach for Satoshi Variable Font */
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,600,700,800,900&display=swap');
